@@ -78,7 +78,7 @@ button {
   background: #f7d3a5;
   cursor: pointer;
   font-size: 18px;
-  font-family: 'Great Vibes', cursive;
+  font-family: 'Great Vibes';
   color: #3b2f2f;
   transition: all 0.3s ease;
 }
