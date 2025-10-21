@@ -4,7 +4,7 @@
 function revealSurprise() {
   const surprise = document.getElementById('surprise');
   surprise.classList.remove('hidden');
-  alert("💌 Surprise!Cancel and  Scroll down to see your memories!");
+  alert("💌 Surprise! Cancel and  Scroll down to see your memories!");
 
   // Optional: play background music with fade-in
   const music = document.getElementById('bg-music');
@@ -58,7 +58,7 @@ function moveTile(index) {
 // Reveal surprise message
 function revealMessage() {
   const msg = document.getElementById("message");
-  msg.textContent = "💖 Happy Birthday Aadhuu ,check your bag! 🎂✨";
+  msg.textContent = "💖 Happy Birthday Aadhuu 🤍🎂✨";
   msg.style.opacity = 1;
 }
 
