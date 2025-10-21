@@ -1,0 +1,183 @@
+/* Body & Background */
+/* ---------------------- 🌸 GENERAL PAGE STYLE ---------------------- */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: url('images/old_letter.PNG') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Great Vibes', cursive;
+  color: #3b2f2f;
+  text-align: center;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(110, 80, 40, 0.1);
+  pointer-events: none;
+}
+#surprise { text-align: center; }
+
+/* ---------------------- 💌 LETTER BOX ---------------------- */
+
+.letter {
+  margin: 10% auto;
+  background: rgba(255, 248, 220, 0.85);
+  padding: 40px;
+  width: 60%;
+  border: 2px solid #b88a60;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.title1, .para1 {
+  font-family: 'Great Vibes', cursive;
+  color: #3b2f2f;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* ---------------------- 📸 GALLERY ---------------------- */
+
+.gallery img {
+  width: 150px;
+  margin: 10px;
+  border: 2px solid #b88a60;
+  border-radius: 5px;
+  transform: rotate(-2deg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: rotate(0deg) scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* ---------------------- 🎁 HIDDEN SECTIONS ---------------------- */
+
+.hidden {
+  display: none;
+  text-align: center;
+}
+
+/* ---------------------- 💖 BUTTONS ---------------------- */
+
+.button1 {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  background: #f7d3a5;
+  cursor: pointer;
+  font-size: 18px;
+  font-family: 'Great Vibes', cursive;
+  color: #3b2f2f;
+  transition: all 0.3s ease;
+}
+
+.button1:hover {
+  background: linear-gradient(to bottom right, #efc885, #d9af74);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+
+.button1:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 3px 5px rgba(0,0,0,0.3);
+}
+
+.button2 {
+  margin-top: 30px;
+}
+
+/* ---------------------- 🧩 PUZZLE CONTAINER ---------------------- */
+#puzzle {
+  position: relative;
+  width: 360px; /* 120px × 3 */
+  height: 360px;
+  margin: 50px auto;
+  border: 3px solid #f5d6a1;
+  background: rgba(255, 248, 220, 0.8);
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+/* ---------------------- PUZZLE TILE ---------------------- */
+.tile {
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  background-image: url('images/my-love-photo.PNG'); /* your photo */
+  background-size: 360px 360px; /* 3 tiles × 120px */
+  background-repeat: no-repeat;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.6);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: transform 0.25s ease-in-out;
+}
+
+.tile.hidden {
+  opacity: 0;
+  visibility: hidden;
+  cursor: default;
+  box-shadow: none;
+}
+
+/* ---------------------- 💬 MESSAGE BELOW PUZZLE ---------------------- */
+
+#message {
+  font-size: 24px;
+  color: #a85b5b;
+  opacity: 0;
+  transition: opacity 1s ease;
+  margin-top: 20px;
+}
+
+/* ---------------------- ❤️ FLOATING HEART CANVAS ---------------------- */
+
+#hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------------------- 📱 RESPONSIVE DESIGN ---------------------- */
+
+@media (max-width: 600px) {
+  .letter {
+    width: 85%;
+    padding: 25px;
+  }
+
+  #puzzle {
+  position: relative;
+  width: 360px; /* 120px × 3 */
+  height: 360px;
+  margin: 50px auto;
+  border: 3px solid #f5d6a1;
+  background: rgba(255, 248, 220, 0.8);
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+  .tile {
+    width: 90px;
+    height: 90px;
+    background-size: 270px 270px;
+  }
+
+  #message {
+    font-size: 20px;
+  }
+}

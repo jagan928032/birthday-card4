@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To My Love 💌</title> -->
+    <title>Letter to Aadhuu🤍</title>
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+ 
+  
+</head>
+<body>
+  <div class="letter">
+    <h1 class="title1">My Dearest Aadhu,</h1>
+    <p class="para1">
+      From miles apart, I send you this letter...<br>
+      Every word carries my love, every pixel holds my heart. 💖
+    </p>
+    <button class="button1 " id="open-btn" onclick="revealSurprise()">Open Your Surprise 🎁</button>
+  </div>
+
+  <div id="surprise" class="hidden">
+    <h2 class="title1">Our Memories 📸</h2>
+    <div class="gallery">
+      <img src="images/IMG_5899.heic">
+      <img src="images/IMG_6026.heic">
+      <img src="images/IMG_5757.heic">
+       <img src="images/IMG_5757.heic">
+        <img src="images/IMG_5757.heic">
+      
+    </div>
+    <button class="button1 button2" id="open-btn1" onclick="openPuzzle()">Play the Puzzle 🧩</button>
+
+  </div>
+
+  <!-- Hidden background music -->
+  <audio id="bg-music" src="music/your-song.mp3" loop></audio>
+
+  <script>
+    function revealSurprise() {
+      document.getElementById('surprise').classList.remove('hidden');
+      alert("💌 Surprise! Scroll down to see your memories!");
+
+      // Play music with fade-in
+      const music = document.getElementById('bg-music');
+      music.volume = 0;
+      music.play();
+      let vol = 0;
+      const fade = setInterval(() => {
+        if (vol < 1) {
+          vol += 0.05;
+          music.volume = vol;
+        } else {
+          clearInterval(fade);
+        }
+      }, 200);
+    }
+  </script>
+<script>
+  function openPuzzle() {
+    window.open("puzzle.html", "_blank"); // opens puzzle.html in a new tab
+  }
+</script>
+
+  
+</body>
+</html>
